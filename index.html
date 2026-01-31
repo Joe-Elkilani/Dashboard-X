@@ -48,7 +48,9 @@
           />
         </div>
       </div>
-      <div class="bg-[#0b1739] ps-3 rounded-sm">
+      <div
+        class="bg-[#0b1739] ps-3 flex items-center rounded-md border-2 border-[#343b4f]"
+      >
         <i
           class="fa-solid fa-magnifying-glass text-[#636e93] cursor-pointer"
         ></i>
@@ -65,7 +67,9 @@
           <div class="flex items-center gap-5">
             <h2 class="text-3xl font-bold text-white">Users</h2>
             <div>
-              <div class="bg-[#0b1739] ps-3 rounded-sm">
+              <div
+                class="bg-[#0b1739] ps-3 rounded-md border-2 border-[#343b4f]"
+              >
                 <i
                   class="fa-solid fa-magnifying-glass text-[#636e93] cursor-pointer"
                 ></i>
@@ -79,15 +83,15 @@
           </div>
           <div>
             <button
-              class="border-0 outline-0 text-white bg-[#cb3cff] rounded-sm font-medium text-[20px] px-6 py-3 hover:bg-[#b032e6] transition-all duration-300"
+              class="border-0 outline-0 text-white bg-[#cb3cff] cursor-pointer rounded-sm font-medium text-[20px] px-6 py-3 hover:bg-[#b032e6] transition-all duration-300"
             >
               Add User
             </button>
           </div>
         </div>
-        <div class="flex justify-between items-center">
+        <div class="flex justify-between items-center mb-13">
           <div
-            class="flex items-center justify-between gap-7 px-5 py-3.75 bg-[#0b1739] rounded-md"
+            class="flex items-center justify-between gap-7 px-5 py-3 bg-[#0b1739] border-2 border-[#343b4f] rounded-md"
           >
             <div>
               <img src="Public/imgs/icon1.png" loading="lazy" alt="Icon 1" />
@@ -97,11 +101,16 @@
               <h4 class="text-[#aeb9e1] font-normal text-[16px]">250</h4>
             </div>
             <div>
-              <img src="Public/imgs/list.png" loading="lazy" alt="List Icon" />
+              <img
+                src="Public/imgs/list.png"
+                class="cursor-pointer"
+                loading="lazy"
+                alt="List Icon"
+              />
             </div>
           </div>
           <div
-            class="flex items-center justify-between gap-7 px-5 py-3.75 bg-[#0b1739] rounded-md"
+            class="flex items-center justify-between gap-7 px-5 py-3 bg-[#0b1739] rounded-md border-2 border-[#343b4f]"
           >
             <div>
               <img src="Public/imgs/icon2.png" loading="lazy" alt="Icon 1" />
@@ -111,11 +120,16 @@
               <h4 class="text-[#aeb9e1] font-normal text-[16px]">15</h4>
             </div>
             <div>
-              <img src="Public/imgs/list.png" loading="lazy" alt="List Icon" />
+              <img
+                src="Public/imgs/list.png"
+                class="cursor-pointer"
+                loading="lazy"
+                alt="List Icon"
+              />
             </div>
           </div>
           <div
-            class="flex items-center justify-between gap-7 px-5 py-3.75 bg-[#0b1739] rounded-md"
+            class="flex items-center justify-between gap-7 px-5 py-3 bg-[#0b1739] rounded-md border-2 border-[#343b4f]"
           >
             <div>
               <img src="Public/imgs/icon3.png" loading="lazy" alt="Icon 1" />
@@ -125,11 +139,16 @@
               <h4 class="text-[#aeb9e1] font-normal text-[16px]">200</h4>
             </div>
             <div>
-              <img src="Public/imgs/list.png" loading="lazy" alt="List Icon" />
+              <img
+                src="Public/imgs/list.png"
+                class="cursor-pointer"
+                loading="lazy"
+                alt="List Icon"
+              />
             </div>
           </div>
           <div
-            class="flex items-center justify-between gap-7 border-2 border-[#fff] px-5 py-3.75 bg-[#0b1739] rounded-md"
+            class="flex items-center justify-between gap-7 border-2 border-[#343b4f] px-5 py-3 bg-[#0b1739] rounded-md"
           >
             <div>
               <img src="Public/imgs/icon4.png" loading="lazy" alt="Icon 1" />
@@ -139,9 +158,166 @@
               <h4 class="text-[#aeb9e1] font-normal text-[16px]">35</h4>
             </div>
             <div>
-              <img src="Public/imgs/list.png" loading="lazy" alt="List Icon" />
+              <img
+                src="Public/imgs/list.png"
+                class="cursor-pointer"
+                loading="lazy"
+                alt="List Icon"
+              />
             </div>
           </div>
+        </div>
+        <div class="border-2 border-[#343b4f] rounded-md">
+          <div
+            class="flex justify-between items-center bg-[#0b1739] border-b px-10 py-2 text-white border-b-[#343b4f]"
+          >
+            <div>
+              <h2>All Users</h2>
+            </div>
+            <div>
+              <h2><span class="text-[#cb3cff]">1 - 10</span> of 256</h2>
+            </div>
+          </div>
+          <table class="w-full text-white border-collapse">
+            <thead class="border-b border-[#2a2f55] bg-[#0b1739]">
+              <tr class="text-left">
+                <th class="py-3 px-2">
+                  <div
+                    class="w-5 h-5 bg-[#cb3cff] rounded-sm flex justify-center items-center"
+                  >
+                    <div class="bg-white h-0.75 w-3 rounded-md"></div>
+                  </div>
+                </th>
+
+                <th class="py-3 px-2">
+                  <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-user text-[#aeb9e1]"></i>
+                    Name
+                    <img
+                      src="Public/imgs/scrool.png"
+                      loading="lazy"
+                      alt="Scroll Icon"
+                    />
+                  </div>
+                </th>
+
+                <th class="py-3 px-2">
+                  <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-phone text-[#aeb9e1]"></i>
+                    Phone
+                    <img
+                      src="Public/imgs/scrool.png"
+                      loading="lazy"
+                      alt="Scroll Icon"
+                    />
+                  </div>
+                </th>
+
+                <th class="py-3 px-2">
+                  <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-location-dot text-[#aeb9e1]"></i>
+                    Location
+                    <img
+                      src="Public/imgs/scrool.png"
+                      loading="lazy"
+                      alt="Scroll Icon"
+                    />
+                  </div>
+                </th>
+
+                <th class="py-3 px-2">
+                  <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-briefcase text-[#aeb9e1]"></i>
+                    Company
+                    <img
+                      src="Public/imgs/scrool.png"
+                      loading="lazy"
+                      alt="Scroll Icon"
+                    />
+                  </div>
+                </th>
+
+                <th class="py-3 px-2">
+                  <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-square-check text-[#aeb9e1]"></i>
+                    Status
+                    <img
+                      src="Public/imgs/scrool.png"
+                      loading="lazy"
+                      alt="Scroll Icon"
+                    />
+                  </div>
+                </th>
+                <th></th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr
+                class="border-b border-[#2a2f55] hover:bg-[#1e2348] transition py-4"
+              >
+                <td class="py-3 px-2">
+                  <label class="relative flex items-center cursor-pointer">
+                    <input type="checkbox" class="peer hidden" />
+                    <span
+                      class="w-5 h-5 border border-[#aeb9e1] rounded-sm flex items-center justify-center peer-checked:bg-[#cb3cff] peer-checked:border-[#cb3cff] transition"
+                    >
+                      <i
+                        class="fa-solid fa-check text-white text-xs hidden peer-checked:block"
+                      ></i>
+                    </span>
+                  </label>
+                </td>
+
+                <td class="py-3 px-2">
+                  <div class="flex items-center gap-2">
+                    <div>
+                      <img src="" alt="" />
+                    </div>
+                    <div>
+                      <h3>Yousef</h3>
+                      <h4>Yousef@gmail.com</h4>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-3 px-2">+201032438153</td>
+                <td class="py-3 px-2">Shebin Elkom</td>
+                <td class="py-3 px-2">
+                  <img src="" alt="" class="w-6 h-6 rounded-full" />
+                </td>
+                <td class="py-3 px-2 text-green-400">Good</td>
+                <td class="py-3 px-2">
+                  <i class="fa-solid fa-pen text-[#aeb9e1]"></i>
+                  <i class="fa-solid fa-trash text-[#aeb9e1]"></i>
+                </td>
+              </tr>
+
+              <tr
+                class="border-b border-[#2a2f55] bg-[#0b1739] hover:bg-[#1e2348] transition"
+              >
+                <td class="py-3 px-2">
+                  <label class="relative flex items-center cursor-pointer">
+                    <input type="checkbox" class="peer hidden" />
+                    <span
+                      class="w-5 h-5 border border-[#aeb9e1] rounded-sm flex items-center justify-center peer-checked:bg-[#cb3cff] peer-checked:border-[#cb3cff] transition"
+                    >
+                      <i
+                        class="fa-solid fa-check text-white text-xs hidden peer-checked:block"
+                      ></i>
+                    </span>
+                  </label>
+                </td>
+
+                <td class="py-3 px-2">Yousef Elkilani</td>
+                <td class="py-3 px-2">+201032438153</td>
+                <td class="py-3 px-2">Shebin Elkom</td>
+                <td class="py-3 px-2">
+                  <img src="" alt="" class="w-6 h-6 rounded-full" />
+                </td>
+                <td class="py-3 px-2 text-green-400">Good</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
