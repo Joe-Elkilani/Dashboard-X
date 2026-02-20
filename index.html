@@ -33,32 +33,34 @@
     <title>Dashboard</title>
   </head>
   <body class="min-h-screen p-0 m-0 bg-[#081028] flex justify-between">
-    <div class="w-75 p-7 shadow h-screen">
-      <div class="flex justify-between items-center mb-5">
-        <div class="flex gap-4 items-center">
-          <img src="Public/imgs/Icon.png" loading="lazy" alt="Home icon" />
-          <h2 class="text-white text-2xl font-bold">DashDark X</h2>
+    <div class="w-75 h-screen">
+      <div class="w-75 p-7 shadow h-screen fixed top-0 left-0">
+        <div class="flex justify-between items-center mb-5">
+          <div class="flex gap-4 items-center">
+            <img src="Public/imgs/Icon.png" loading="lazy" alt="Home icon" />
+            <h2 class="text-white text-2xl font-bold">DashDark X</h2>
+          </div>
+          <div>
+            <img
+              src="Public/imgs/Zoom.png"
+              class="cursor-pointer"
+              loading="lazy"
+              alt="Icon"
+            />
+          </div>
         </div>
-        <div>
-          <img
-            src="Public/imgs/Zoom.png"
-            class="cursor-pointer"
-            loading="lazy"
-            alt="Icon"
+        <div
+          class="bg-[#0b1739] ps-3 flex items-center rounded-md border-2 border-[#343b4f]"
+        >
+          <i
+            class="fa-solid fa-magnifying-glass text-[#636e93] cursor-pointer"
+          ></i>
+          <input
+            type="text"
+            class="text-[#636e93] placeholder:text-[#636e93] p-3 border-0 outline-0"
+            placeholder="Search For..."
           />
         </div>
-      </div>
-      <div
-        class="bg-[#0b1739] ps-3 flex items-center rounded-md border-2 border-[#343b4f]"
-      >
-        <i
-          class="fa-solid fa-magnifying-glass text-[#636e93] cursor-pointer"
-        ></i>
-        <input
-          type="text"
-          class="text-[#636e93] placeholder:text-[#636e93] p-3 border-0 outline-0"
-          placeholder="Search For..."
-        />
       </div>
     </div>
     <section class="h-screen w-full flex justify-center">
@@ -272,7 +274,11 @@
                 <td class="py-3 px-2">
                   <div class="flex items-center gap-2">
                     <div>
-                      <img src="" alt="" />
+                      <img
+                        src="Public/imgs/Avatar Circle.png"
+                        loading="lazy"
+                        alt="Avatar Img"
+                      />
                     </div>
                     <div>
                       <h3>Yousef</h3>
@@ -282,10 +288,25 @@
                 </td>
                 <td class="py-3 px-2">+201032438153</td>
                 <td class="py-3 px-2">Shebin Elkom</td>
-                <td class="py-3 px-2">
-                  <img src="" alt="" class="w-6 h-6 rounded-full" />
+                <td class="py-3 px-2 flex items-center gap-1">
+                  <img
+                    src="Public/imgs/Google.png"
+                    alt="Google"
+                    loading="lazy"
+                    class="rounded-full"
+                  />
+                  <span>Google</span>
                 </td>
-                <td class="py-3 px-2 text-green-400">Good</td>
+                <td class="py-3 px-2">
+                  <a
+                    href="#"
+                    class="border flex items-center w-fit gap-2 text-[#14ca74] bg-[#09363b] border-[#14ca74] rounded-sm px-2 py-1"
+                    ><span
+                      class="w-0.75 h-0.75 bg-[#14ca74] rounded-full inline-block"
+                    ></span>
+                    Online</a
+                  >
+                </td>
                 <td class="py-3 px-2">
                   <i class="fa-solid fa-pen text-[#aeb9e1]"></i>
                   <i class="fa-solid fa-trash text-[#aeb9e1]"></i>
@@ -308,13 +329,507 @@
                   </label>
                 </td>
 
-                <td class="py-3 px-2">Yousef Elkilani</td>
+                <td class="py-3 px-2">
+                  <div class="flex items-center gap-2">
+                    <div>
+                      <img
+                        src="Public/imgs/Avatar Circle.png"
+                        loading="lazy"
+                        alt="Avatar Img"
+                      />
+                    </div>
+                    <div>
+                      <h3>Yousef</h3>
+                      <h4>Yousef@gmail.com</h4>
+                    </div>
+                  </div>
+                </td>
                 <td class="py-3 px-2">+201032438153</td>
                 <td class="py-3 px-2">Shebin Elkom</td>
-                <td class="py-3 px-2">
-                  <img src="" alt="" class="w-6 h-6 rounded-full" />
+                <td class="py-3 px-2 flex items-center gap-1">
+                  <img
+                    src="Public/imgs/Webflow.png"
+                    alt="Webflow"
+                    loading="lazy"
+                    class="rounded-full"
+                  />
+                  <span>Webflow</span>
                 </td>
-                <td class="py-3 px-2 text-green-400">Good</td>
+                <td class="py-3 px-2">
+                  <a
+                    href="#"
+                    class="border flex items-center w-fit gap-2 text-[#aeb9e1] bg-[#2c375b] border-[#aeb9e1] rounded-sm px-2 py-1"
+                    ><span
+                      class="w-0.75 h-0.75 bg-[#aeb9e1] rounded-full inline-block"
+                    ></span>
+                    Offline</a
+                  >
+                </td>
+                <td class="py-3 px-2">
+                  <i class="fa-solid fa-pen text-[#aeb9e1]"></i>
+                  <i class="fa-solid fa-trash text-[#aeb9e1]"></i>
+                </td>
+              </tr>
+
+              <tr
+                class="border-b border-[#2a2f55] hover:bg-[#1e2348] transition py-4"
+              >
+                <td class="py-3 px-2">
+                  <label class="relative flex items-center cursor-pointer">
+                    <input type="checkbox" class="peer hidden" />
+                    <span
+                      class="w-5 h-5 border border-[#aeb9e1] rounded-sm flex items-center justify-center peer-checked:bg-[#cb3cff] peer-checked:border-[#cb3cff] transition"
+                    >
+                      <i
+                        class="fa-solid fa-check text-white text-xs hidden peer-checked:block"
+                      ></i>
+                    </span>
+                  </label>
+                </td>
+
+                <td class="py-3 px-2">
+                  <div class="flex items-center gap-2">
+                    <div>
+                      <img
+                        src="Public/imgs/Avatar Circle.png"
+                        loading="lazy"
+                        alt="Avatar Img"
+                      />
+                    </div>
+                    <div>
+                      <h3>Yousef</h3>
+                      <h4>Yousef@gmail.com</h4>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-3 px-2">+201032438153</td>
+                <td class="py-3 px-2">Shebin Elkom</td>
+                <td class="py-3 px-2 flex items-center gap-1">
+                  <img
+                    src="Public/imgs/Google.png"
+                    alt="Google"
+                    loading="lazy"
+                    class="rounded-full"
+                  />
+                  <span>Google</span>
+                </td>
+                <td class="py-3 px-2">
+                  <a
+                    href="#"
+                    class="border flex items-center w-fit gap-2 text-[#14ca74] bg-[#09363b] border-[#14ca74] rounded-sm px-2 py-1"
+                    ><span
+                      class="w-0.75 h-0.75 bg-[#14ca74] rounded-full inline-block"
+                    ></span>
+                    Online</a
+                  >
+                </td>
+                <td class="py-3 px-2">
+                  <i class="fa-solid fa-pen text-[#aeb9e1]"></i>
+                  <i class="fa-solid fa-trash text-[#aeb9e1]"></i>
+                </td>
+              </tr>
+
+              <tr
+                class="border-b border-[#2a2f55] bg-[#0b1739] hover:bg-[#1e2348] transition"
+              >
+                <td class="py-3 px-2">
+                  <label class="relative flex items-center cursor-pointer">
+                    <input type="checkbox" class="peer hidden" />
+                    <span
+                      class="w-5 h-5 border border-[#aeb9e1] rounded-sm flex items-center justify-center peer-checked:bg-[#cb3cff] peer-checked:border-[#cb3cff] transition"
+                    >
+                      <i
+                        class="fa-solid fa-check text-white text-xs hidden peer-checked:block"
+                      ></i>
+                    </span>
+                  </label>
+                </td>
+
+                <td class="py-3 px-2">
+                  <div class="flex items-center gap-2">
+                    <div>
+                      <img
+                        src="Public/imgs/Avatar Circle.png"
+                        loading="lazy"
+                        alt="Avatar Img"
+                      />
+                    </div>
+                    <div>
+                      <h3>Yousef</h3>
+                      <h4>Yousef@gmail.com</h4>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-3 px-2">+201032438153</td>
+                <td class="py-3 px-2">Shebin Elkom</td>
+                <td class="py-3 px-2 flex items-center gap-1">
+                  <img
+                    src="Public/imgs/Webflow.png"
+                    alt="Webflow"
+                    loading="lazy"
+                    class="rounded-full"
+                  />
+                  <span>Webflow</span>
+                </td>
+                <td class="py-3 px-2">
+                  <a
+                    href="#"
+                    class="border flex items-center w-fit gap-2 text-[#aeb9e1] bg-[#2c375b] border-[#aeb9e1] rounded-sm px-2 py-1"
+                    ><span
+                      class="w-0.75 h-0.75 bg-[#aeb9e1] rounded-full inline-block"
+                    ></span>
+                    Offline</a
+                  >
+                </td>
+                <td class="py-3 px-2">
+                  <i class="fa-solid fa-pen text-[#aeb9e1]"></i>
+                  <i class="fa-solid fa-trash text-[#aeb9e1]"></i>
+                </td>
+              </tr>
+              <tr
+                class="border-b border-[#2a2f55] hover:bg-[#1e2348] transition py-4"
+              >
+                <td class="py-3 px-2">
+                  <label class="relative flex items-center cursor-pointer">
+                    <input type="checkbox" class="peer hidden" />
+                    <span
+                      class="w-5 h-5 border border-[#aeb9e1] rounded-sm flex items-center justify-center peer-checked:bg-[#cb3cff] peer-checked:border-[#cb3cff] transition"
+                    >
+                      <i
+                        class="fa-solid fa-check text-white text-xs hidden peer-checked:block"
+                      ></i>
+                    </span>
+                  </label>
+                </td>
+
+                <td class="py-3 px-2">
+                  <div class="flex items-center gap-2">
+                    <div>
+                      <img
+                        src="Public/imgs/Avatar Circle.png"
+                        loading="lazy"
+                        alt="Avatar Img"
+                      />
+                    </div>
+                    <div>
+                      <h3>Yousef</h3>
+                      <h4>Yousef@gmail.com</h4>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-3 px-2">+201032438153</td>
+                <td class="py-3 px-2">Shebin Elkom</td>
+                <td class="py-3 px-2 flex items-center gap-1">
+                  <img
+                    src="Public/imgs/Google.png"
+                    alt="Google"
+                    loading="lazy"
+                    class="rounded-full"
+                  />
+                  <span>Google</span>
+                </td>
+                <td class="py-3 px-2">
+                  <a
+                    href="#"
+                    class="border flex items-center w-fit gap-2 text-[#14ca74] bg-[#09363b] border-[#14ca74] rounded-sm px-2 py-1"
+                    ><span
+                      class="w-0.75 h-0.75 bg-[#14ca74] rounded-full inline-block"
+                    ></span>
+                    Online</a
+                  >
+                </td>
+                <td class="py-3 px-2">
+                  <i class="fa-solid fa-pen text-[#aeb9e1]"></i>
+                  <i class="fa-solid fa-trash text-[#aeb9e1]"></i>
+                </td>
+              </tr>
+
+              <tr
+                class="border-b border-[#2a2f55] bg-[#0b1739] hover:bg-[#1e2348] transition"
+              >
+                <td class="py-3 px-2">
+                  <label class="relative flex items-center cursor-pointer">
+                    <input type="checkbox" class="peer hidden" />
+                    <span
+                      class="w-5 h-5 border border-[#aeb9e1] rounded-sm flex items-center justify-center peer-checked:bg-[#cb3cff] peer-checked:border-[#cb3cff] transition"
+                    >
+                      <i
+                        class="fa-solid fa-check text-white text-xs hidden peer-checked:block"
+                      ></i>
+                    </span>
+                  </label>
+                </td>
+
+                <td class="py-3 px-2">
+                  <div class="flex items-center gap-2">
+                    <div>
+                      <img
+                        src="Public/imgs/Avatar Circle.png"
+                        loading="lazy"
+                        alt="Avatar Img"
+                      />
+                    </div>
+                    <div>
+                      <h3>Yousef</h3>
+                      <h4>Yousef@gmail.com</h4>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-3 px-2">+201032438153</td>
+                <td class="py-3 px-2">Shebin Elkom</td>
+                <td class="py-3 px-2 flex items-center gap-1">
+                  <img
+                    src="Public/imgs/Webflow.png"
+                    alt="Webflow"
+                    loading="lazy"
+                    class="rounded-full"
+                  />
+                  <span>Webflow</span>
+                </td>
+                <td class="py-3 px-2">
+                  <a
+                    href="#"
+                    class="border flex items-center w-fit gap-2 text-[#aeb9e1] bg-[#2c375b] border-[#aeb9e1] rounded-sm px-2 py-1"
+                    ><span
+                      class="w-0.75 h-0.75 bg-[#aeb9e1] rounded-full inline-block"
+                    ></span>
+                    Offline</a
+                  >
+                </td>
+                <td class="py-3 px-2">
+                  <i class="fa-solid fa-pen text-[#aeb9e1]"></i>
+                  <i class="fa-solid fa-trash text-[#aeb9e1]"></i>
+                </td>
+              </tr>
+              <tr
+                class="border-b border-[#2a2f55] hover:bg-[#1e2348] transition py-4"
+              >
+                <td class="py-3 px-2">
+                  <label class="relative flex items-center cursor-pointer">
+                    <input type="checkbox" class="peer hidden" />
+                    <span
+                      class="w-5 h-5 border border-[#aeb9e1] rounded-sm flex items-center justify-center peer-checked:bg-[#cb3cff] peer-checked:border-[#cb3cff] transition"
+                    >
+                      <i
+                        class="fa-solid fa-check text-white text-xs hidden peer-checked:block"
+                      ></i>
+                    </span>
+                  </label>
+                </td>
+
+                <td class="py-3 px-2">
+                  <div class="flex items-center gap-2">
+                    <div>
+                      <img
+                        src="Public/imgs/Avatar Circle.png"
+                        loading="lazy"
+                        alt="Avatar Img"
+                      />
+                    </div>
+                    <div>
+                      <h3>Yousef</h3>
+                      <h4>Yousef@gmail.com</h4>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-3 px-2">+201032438153</td>
+                <td class="py-3 px-2">Shebin Elkom</td>
+                <td class="py-3 px-2 flex items-center gap-1">
+                  <img
+                    src="Public/imgs/Google.png"
+                    alt="Google"
+                    loading="lazy"
+                    class="rounded-full"
+                  />
+                  <span>Google</span>
+                </td>
+                <td class="py-3 px-2">
+                  <a
+                    href="#"
+                    class="border flex items-center w-fit gap-2 text-[#14ca74] bg-[#09363b] border-[#14ca74] rounded-sm px-2 py-1"
+                    ><span
+                      class="w-0.75 h-0.75 bg-[#14ca74] rounded-full inline-block"
+                    ></span>
+                    Online</a
+                  >
+                </td>
+                <td class="py-3 px-2">
+                  <i class="fa-solid fa-pen text-[#aeb9e1]"></i>
+                  <i class="fa-solid fa-trash text-[#aeb9e1]"></i>
+                </td>
+              </tr>
+
+              <tr
+                class="border-b border-[#2a2f55] bg-[#0b1739] hover:bg-[#1e2348] transition"
+              >
+                <td class="py-3 px-2">
+                  <label class="relative flex items-center cursor-pointer">
+                    <input type="checkbox" class="peer hidden" />
+                    <span
+                      class="w-5 h-5 border border-[#aeb9e1] rounded-sm flex items-center justify-center peer-checked:bg-[#cb3cff] peer-checked:border-[#cb3cff] transition"
+                    >
+                      <i
+                        class="fa-solid fa-check text-white text-xs hidden peer-checked:block"
+                      ></i>
+                    </span>
+                  </label>
+                </td>
+
+                <td class="py-3 px-2">
+                  <div class="flex items-center gap-2">
+                    <div>
+                      <img
+                        src="Public/imgs/Avatar Circle.png"
+                        loading="lazy"
+                        alt="Avatar Img"
+                      />
+                    </div>
+                    <div>
+                      <h3>Yousef</h3>
+                      <h4>Yousef@gmail.com</h4>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-3 px-2">+201032438153</td>
+                <td class="py-3 px-2">Shebin Elkom</td>
+                <td class="py-3 px-2 flex items-center gap-1">
+                  <img
+                    src="Public/imgs/Webflow.png"
+                    alt="Webflow"
+                    loading="lazy"
+                    class="rounded-full"
+                  />
+                  <span>Webflow</span>
+                </td>
+                <td class="py-3 px-2">
+                  <a
+                    href="#"
+                    class="border flex items-center w-fit gap-2 text-[#aeb9e1] bg-[#2c375b] border-[#aeb9e1] rounded-sm px-2 py-1"
+                    ><span
+                      class="w-0.75 h-0.75 bg-[#aeb9e1] rounded-full inline-block"
+                    ></span>
+                    Offline</a
+                  >
+                </td>
+                <td class="py-3 px-2">
+                  <i class="fa-solid fa-pen text-[#aeb9e1]"></i>
+                  <i class="fa-solid fa-trash text-[#aeb9e1]"></i>
+                </td>
+              </tr>
+              <tr
+                class="border-b border-[#2a2f55] hover:bg-[#1e2348] transition py-4"
+              >
+                <td class="py-3 px-2">
+                  <label class="relative flex items-center cursor-pointer">
+                    <input type="checkbox" class="peer hidden" />
+                    <span
+                      class="w-5 h-5 border border-[#aeb9e1] rounded-sm flex items-center justify-center peer-checked:bg-[#cb3cff] peer-checked:border-[#cb3cff] transition"
+                    >
+                      <i
+                        class="fa-solid fa-check text-white text-xs hidden peer-checked:block"
+                      ></i>
+                    </span>
+                  </label>
+                </td>
+
+                <td class="py-3 px-2">
+                  <div class="flex items-center gap-2">
+                    <div>
+                      <img
+                        src="Public/imgs/Avatar Circle.png"
+                        loading="lazy"
+                        alt="Avatar Img"
+                      />
+                    </div>
+                    <div>
+                      <h3>Yousef</h3>
+                      <h4>Yousef@gmail.com</h4>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-3 px-2">+201032438153</td>
+                <td class="py-3 px-2">Shebin Elkom</td>
+                <td class="py-3 px-2 flex items-center gap-1">
+                  <img
+                    src="Public/imgs/Google.png"
+                    alt="Google"
+                    loading="lazy"
+                    class="rounded-full"
+                  />
+                  <span>Google</span>
+                </td>
+                <td class="py-3 px-2">
+                  <a
+                    href="#"
+                    class="border flex items-center w-fit gap-2 text-[#14ca74] bg-[#09363b] border-[#14ca74] rounded-sm px-2 py-1"
+                    ><span
+                      class="w-0.75 h-0.75 bg-[#14ca74] rounded-full inline-block"
+                    ></span>
+                    Online</a
+                  >
+                </td>
+                <td class="py-3 px-2">
+                  <i class="fa-solid fa-pen text-[#aeb9e1]"></i>
+                  <i class="fa-solid fa-trash text-[#aeb9e1]"></i>
+                </td>
+              </tr>
+
+              <tr
+                class="border-b border-[#2a2f55] bg-[#0b1739] hover:bg-[#1e2348] transition"
+              >
+                <td class="py-3 px-2">
+                  <label class="relative flex items-center cursor-pointer">
+                    <input type="checkbox" class="peer hidden" />
+                    <span
+                      class="w-5 h-5 border border-[#aeb9e1] rounded-sm flex items-center justify-center peer-checked:bg-[#cb3cff] peer-checked:border-[#cb3cff] transition"
+                    >
+                      <i
+                        class="fa-solid fa-check text-white text-xs hidden peer-checked:block"
+                      ></i>
+                    </span>
+                  </label>
+                </td>
+
+                <td class="py-3 px-2">
+                  <div class="flex items-center gap-2">
+                    <div>
+                      <img
+                        src="Public/imgs/Avatar Circle.png"
+                        loading="lazy"
+                        alt="Avatar Img"
+                      />
+                    </div>
+                    <div>
+                      <h3>Yousef</h3>
+                      <h4>Yousef@gmail.com</h4>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-3 px-2">+201032438153</td>
+                <td class="py-3 px-2">Shebin Elkom</td>
+                <td class="py-3 px-2 flex items-center gap-1">
+                  <img
+                    src="Public/imgs/Webflow.png"
+                    alt="Webflow"
+                    loading="lazy"
+                    class="rounded-full"
+                  />
+                  <span>Webflow</span>
+                </td>
+                <td class="py-3 px-2">
+                  <a
+                    href="#"
+                    class="border flex items-center w-fit gap-2 text-[#aeb9e1] bg-[#2c375b] border-[#aeb9e1] rounded-sm px-2 py-1"
+                    ><span
+                      class="w-0.75 h-0.75 bg-[#aeb9e1] rounded-full inline-block"
+                    ></span>
+                    Offline</a
+                  >
+                </td>
+                <td class="py-3 px-2">
+                  <i class="fa-solid fa-pen text-[#aeb9e1]"></i>
+                  <i class="fa-solid fa-trash text-[#aeb9e1]"></i>
+                </td>
               </tr>
             </tbody>
           </table>

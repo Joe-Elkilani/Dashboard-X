@@ -7,7 +7,6 @@
       "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
-    --color-amber-600: oklch(66.6% 0.179 58.318);
     --color-green-400: oklch(79.2% 0.209 151.711);
     --color-white: #fff;
     --spacing: 0.25rem;
@@ -177,8 +176,17 @@
   }
 }
 @layer utilities {
+  .fixed {
+    position: fixed;
+  }
   .relative {
     position: relative;
+  }
+  .top-0 {
+    top: calc(var(--spacing) * 0);
+  }
+  .left-0 {
+    left: calc(var(--spacing) * 0);
   }
   .container {
     width: 100%;
@@ -213,6 +221,9 @@
   .hidden {
     display: none;
   }
+  .inline-block {
+    display: inline-block;
+  }
   .table {
     display: table;
   }
@@ -222,17 +233,8 @@
   .h-0\.75 {
     height: calc(var(--spacing) * 0.75);
   }
-  .h-4 {
-    height: calc(var(--spacing) * 4);
-  }
   .h-5 {
     height: calc(var(--spacing) * 5);
-  }
-  .h-6 {
-    height: calc(var(--spacing) * 6);
-  }
-  .h-\[3px\] {
-    height: 3px;
   }
   .h-screen {
     height: 100vh;
@@ -240,17 +242,17 @@
   .min-h-screen {
     min-height: 100vh;
   }
+  .w-0 {
+    width: calc(var(--spacing) * 0);
+  }
+  .w-0\.75 {
+    width: calc(var(--spacing) * 0.75);
+  }
   .w-3 {
     width: calc(var(--spacing) * 3);
   }
-  .w-4 {
-    width: calc(var(--spacing) * 4);
-  }
   .w-5 {
     width: calc(var(--spacing) * 5);
-  }
-  .w-6 {
-    width: calc(var(--spacing) * 6);
   }
   .w-75 {
     width: calc(var(--spacing) * 75);
@@ -263,6 +265,9 @@
   }
   .w-\[88\%\] {
     width: 88%;
+  }
+  .w-fit {
+    width: fit-content;
   }
   .w-full {
     width: 100%;
@@ -284,6 +289,9 @@
   }
   .justify-center {
     justify-content: center;
+  }
+  .gap-1 {
+    gap: calc(var(--spacing) * 1);
   }
   .gap-2 {
     gap: calc(var(--spacing) * 2);
@@ -325,6 +333,9 @@
   .border-\[\#2a2f55\] {
     border-color: #2a2f55;
   }
+  .border-\[\#14ca74\] {
+    border-color: #14ca74;
+  }
   .border-\[\#343b4f\] {
     border-color: #343b4f;
   }
@@ -337,14 +348,23 @@
   .bg-\[\#0b1739\] {
     background-color: #0b1739;
   }
+  .bg-\[\#2c375b\] {
+    background-color: #2c375b;
+  }
+  .bg-\[\#14ca74\] {
+    background-color: #14ca74;
+  }
+  .bg-\[\#09363b\] {
+    background-color: #09363b;
+  }
   .bg-\[\#081028\] {
     background-color: #081028;
   }
+  .bg-\[\#aeb9e1\] {
+    background-color: #aeb9e1;
+  }
   .bg-\[\#cb3cff\] {
     background-color: #cb3cff;
-  }
-  .bg-\[0b1739\] {
-    background-color: 0b1739;
   }
   .bg-white {
     background-color: var(--color-white);
@@ -370,6 +390,9 @@
   .px-10 {
     padding-inline: calc(var(--spacing) * 10);
   }
+  .py-1 {
+    padding-block: calc(var(--spacing) * 1);
+  }
   .py-2 {
     padding-block: calc(var(--spacing) * 2);
   }
@@ -384,9 +407,6 @@
   }
   .pt-5 {
     padding-top: calc(var(--spacing) * 5);
-  }
-  .pl-4 {
-    padding-left: calc(var(--spacing) * 4);
   }
   .text-left {
     text-align: left;
@@ -420,6 +440,9 @@
   .font-normal {
     --tw-font-weight: var(--font-weight-normal);
     font-weight: var(--font-weight-normal);
+  }
+  .text-\[\#14ca74\] {
+    color: #14ca74;
   }
   .text-\[\#636e93\] {
     color: #636e93;
@@ -483,11 +506,6 @@
   .placeholder\:text-\[\#636e93\] {
     &::placeholder {
       color: #636e93;
-    }
-  }
-  .checked\:bg-amber-600 {
-    &:checked {
-      background-color: var(--color-amber-600);
     }
   }
   .hover\:bg-\[\#1e2348\] {
